@@ -1,5 +1,3 @@
-# RS1: Package Reorganization
-
 ## Issue
 The organization and function of packages (such as `packages/react-server-cli`) are confusing and lead to some inflexibility.  Further discussion can be found in [#33](../issues/33), [#65](../issues/65), [#547](../issues/547), and [#797](../issues/797).
 
