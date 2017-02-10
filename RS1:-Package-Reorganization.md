@@ -5,7 +5,7 @@ The organization and function of packages (such as `packages/react-server-cli`) 
 None
 
 ## Status
-Pending
+Discussion
 
 ## Detail
 * **Assumptions**: Clearly describe the underlying assumptions in the environment in which you’re making the decision—cost, schedule, technology, and so on. Note that environmental constraints (such as accepted technology standards, enterprise architecture, commonly employed patterns, and so on) might limit the alternatives you consider.
