@@ -5,7 +5,7 @@ Describe the architectural design issue you’re addressing, leaving no question
 Clearly state the architecture’s direction—that is, the position you’ve selected.
 
 ## Status
-The decision’s status, such as pending, decided, or approved.
+The decision’s status.  One of: discussion, approved, or implemented.
 
 ## Detail
 * **Assumptions**: Clearly describe the underlying assumptions in the environment in which you’re making the decision—cost, schedule, technology, and so on. Note that environmental constraints (such as accepted technology standards, enterprise architecture, commonly employed patterns, and so on) might limit the alternatives you consider.
