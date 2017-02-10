@@ -1,5 +1,5 @@
 ## Architecture Decisions
-### Pending
+### Discussion
 * [RS1: Package Reorganization](wiki/RS1:-Package-Reorganization)
 
 ### Approved
