@@ -16,12 +16,12 @@ The package organization is:
     * All isomorphic components
 * react-server-cli/
     * Command line functions only
-* react-server-core-middleware/
+* ~~react-server-core-middleware/~~ `<= move source to react-server`
 * react-server-data-bundle-cache/
 * ~~react-server-examples/~~ `<= delete`
 * react-server-gulp-module-tagger/
 * react-server-integration-tests/
-* react-server-middleware-json-response/
+* ~~react-server-middleware-json-response/~~ `<= move source to react-server`
 * react-server-module-tagger/
 * react-server-redux/
 * react-server-test-pages/
