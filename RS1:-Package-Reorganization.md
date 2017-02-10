@@ -1,6 +1,33 @@
 ## Issue
 The organization and function of packages (such as `packages/react-server-cli`) are confusing and lead to some inflexibility.  Further discussion can be found in [#33](../issues/33), [#65](../issues/65), [#547](../issues/547), and [#797](../issues/797).
 
+The package organization is:
+
+* babel-plugin-react-server/
+* babel-preset-react-server/
+* example-bike-share/ `<= moved from react-server-examples/bike-share`
+* example-hello-world/ `<= moved from react-server-examples/hello-world`
+* example-meteor-site/ `<= moved from react-server-examples/meteor-site`
+* example-redux-basic/ `<= moved from react-server-examples/redux-basic`
+* example-styled-components/ `<= moved from react-server-examples/styled-components`
+* flab/
+* generator-react-server/
+* react-server/
+    * All isomorphic components
+* react-server-cli/
+    * Command line functions only
+* react-server-core-middleware/
+* react-server-data-bundle-cache/
+* ~~react-server-examples/~~ `<= delete`
+* react-server-gulp-module-tagger/
+* react-server-integration-tests/
+* react-server-middleware-json-response/
+* react-server-module-tagger/
+* react-server-redux/
+* react-server-test-pages/
+* react-server-website/
+
+
 ## Decision
 None
 
@@ -8,9 +35,9 @@ None
 Discussion
 
 ## Detail
-* **Assumptions**: Clearly describe the underlying assumptions in the environment in which you’re making the decision—cost, schedule, technology, and so on. Note that environmental constraints (such as accepted technology standards, enterprise architecture, commonly employed patterns, and so on) might limit the alternatives you consider.
+* **Assumptions**: Changing the organization and/or name of packages will be a breaking change for most users of `react-server`.
 
-* **Constraints**: Capture any additional constraints to the environment that the chosen alternative (the decision) might pose.
+* **Constraints**: None.
 
 * **Positions**: List the positions (viable options or alternatives) you considered. These often require long explanations, sometimes even models and diagrams. This isn’t an exhaustive list. However, you don’t want to hear the question "Did you think about...?" during a final review; this leads to loss of credibility and questioning of other architectural decisions. This section also helps ensure that you heard others’ opinions; explicitly stating other opinions helps enroll their advocates in your decision.
 
